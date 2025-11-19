@@ -1,0 +1,17 @@
+[project]
+name = "stripe_sdk"
+version = "0.1.0"
+description = "A professional layered Stripe SDK built by Devam Kumar."
+readme = "README.md"
+authors = [
+  { name = "Devam Kumar", email = "email2devam@gmail.com" }
+]
+requires-python = ">=3.9"
+
+dependencies = [
+    "stripe>=10.0.0"
+]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
