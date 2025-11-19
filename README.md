@@ -30,15 +30,3 @@ session = checkout.create_checkout_session(
 )
 
 print(session.url)
-
-
-
-
-
-
-
-
-
-
-
-create the Demo Flask app using your SDK
